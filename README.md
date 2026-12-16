@@ -13,9 +13,9 @@
 
 ## 🌸 About me
 
-- 💻 Computer Engineering student at **Universidad de La Sabana** (Bogotá, Colombia), graduating in 2027
+- 💻 Computer Engineering student at **Universidad de La Sabana, Colombia**, graduating in 2027
 - 📊 Data Analyst at my university, where I automate data cleaning and consolidation with Python
-- 🛠️ Focused on **Data Engineering**: ETL pipelines, relational data modeling and orchestration
+- 🛠️ Focused on **Data Engineering**: ETL/ELT pipelines, relational data modeling and orchestration
 - ☁️ On the path to the **Google Cloud Professional Data Engineer** certification
 - 💗 I love turning messy raw data into information that is reliable, traceable and ready to analyze
 - 🌎 Spanish (native) · English (advanced)
@@ -23,21 +23,27 @@
 ## ✨ Tech stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,postgres,docker,linux,git,github,vscode&theme=light" alt="Tech stack"/>
+  <a href="https://www.python.org"><img src="https://skillicons.dev/icons?i=python&theme=light" alt="Python"/></a>
+  <a href="https://www.postgresql.org"><img src="https://skillicons.dev/icons?i=postgres&theme=light" alt="PostgreSQL"/></a>
+  <a href="https://www.docker.com"><img src="https://skillicons.dev/icons?i=docker&theme=light" alt="Docker"/></a>
+  <a href="https://ubuntu.com"><img src="https://skillicons.dev/icons?i=linux&theme=light" alt="Linux"/></a>
+  <a href="https://git-scm.com"><img src="https://skillicons.dev/icons?i=git&theme=light" alt="Git"/></a>
+  <a href="https://github.com"><img src="https://skillicons.dev/icons?i=github&theme=light" alt="GitHub"/></a>
+  <a href="https://code.visualstudio.com"><img src="https://skillicons.dev/icons?i=vscode&theme=light" alt="VS Code"/></a>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Pandas-ffd6e8?style=flat-square&logo=pandas&logoColor=150458" alt="Pandas"/>
-  <img src="https://img.shields.io/badge/Prefect-ffd6e8?style=flat-square&logo=prefect&logoColor=070E10" alt="Prefect"/>
+  <a href="https://pandas.pydata.org"><img src="https://img.shields.io/badge/Pandas-ffd6e8?style=flat-square&logo=pandas&logoColor=150458" alt="Pandas"/></a>
+  <a href="https://www.prefect.io"><img src="https://img.shields.io/badge/Prefect-ffd6e8?style=flat-square&logo=prefect&logoColor=070E10" alt="Prefect"/></a>
 </p>
 
 ### 🌱 Currently learning
 
 <p align="center">
-  <img src="https://img.shields.io/badge/BigQuery-ffb3d1?style=flat-square&logo=googlebigquery&logoColor=white" alt="BigQuery"/>
-  <img src="https://img.shields.io/badge/Cloud_Storage-ffb3d1?style=flat-square&logo=googlecloudstorage&logoColor=white" alt="Cloud Storage"/>
-  <img src="https://img.shields.io/badge/Dataflow-ffb3d1?style=flat-square&logo=googlecloud&logoColor=white" alt="Dataflow"/>
-  <img src="https://img.shields.io/badge/PySpark-ffb3d1?style=flat-square&logo=apachespark&logoColor=white" alt="PySpark"/>
+  <a href="https://cloud.google.com/bigquery"><img src="https://img.shields.io/badge/BigQuery-ffb3d1?style=flat-square&logo=googlebigquery&logoColor=white" alt="BigQuery"/></a>
+  <a href="https://cloud.google.com/storage"><img src="https://img.shields.io/badge/Cloud_Storage-ffb3d1?style=flat-square&logo=googlecloudstorage&logoColor=white" alt="Cloud Storage"/></a>
+  <a href="https://cloud.google.com/dataflow"><img src="https://img.shields.io/badge/Dataflow-ffb3d1?style=flat-square&logo=googlecloud&logoColor=white" alt="Dataflow"/></a>
+  <a href="https://spark.apache.org/docs/latest/api/python/"><img src="https://img.shields.io/badge/PySpark-ffb3d1?style=flat-square&logo=apachespark&logoColor=white" alt="PySpark"/></a>
 </p>
 
 ## 🎀 Featured project
